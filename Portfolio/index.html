@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+          content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" 
+          href=
+"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+          integrity=
+"sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+             crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+    <!-- Navbar header section -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h2 class="logo-heading">Antariksh Dave</h2>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars hamburger-icon"></i>
+                <i class="fas fa-times cross-icon"></i>
+            </div>
+            <div class="menu">
+                <ul class="menu-list">
+                    <li class="menu-list-items">
+                        <a class="links" href="#home">
+                              Home
+                          </a>
+                    </li>
+                    <li class="menu-list-items">
+                        <a class="links" href="#portfolio">
+                              Portfolio
+                          </a>
+                    </li>
+                    <li class="menu-list-items">
+                        <a class="links" href="#about">
+                              About
+                          </a>
+                    </li>
+                    <li class="menu-list-items">
+                        <a class="links" href="#services">
+                              Skills
+                          </a>
+                    </li>
+                    <li class="menu-list-items">
+                        <a class="links" href="#contact">
+                              Contact Me
+                          </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+ <!-- Main hero banner -->
+<section id="home" class="hero" style="background-image: url('https://i.ibb.co/MD1Bzxd6/IMG-20250127-WA0049.jpg'); background-size: cover; background-position: center; height: 100vh; display: flex; justify-content: center; align-items: center; position: relative;">
+    <div class="overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5);"></div>
+    <div class="intro" style="position: relative; z-index: 1; text-align: center; color: white;">
+        <div class="headings">
+            <h3 class="greet-heading">Hello, I'm</h3>
+            <h1 class="my-heading">Antariksh Dave</h1>
+            <h4 class="sub-heading">
+                A 3rd year Engineering student at LDCE.
+            </h4>
+        </div>
+        <div class="intro-buttons">
+            <button class="btn common-btn">Know me</button>
+            <!-- Updated Get Resume button that will download your resume -->
+            <a href="https://drive.google.com/file/d/155rnjeTwfMNWON4YZOmcMrZm33kXkjco/view?usp=sharing" download="Antariksh_Dave_Resume.pdf" target="_blank">
+                <button class="btn ghost-btn">Get Resume</button>
+            </a>
+        </div>
+    </div>
+</section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="portfolio-heading">
+            <h1 class="my-heading text-center">Featured Portfolio</h1>
+        </div>
+        <div class="portfolio-content">
+            <div class="my-row">
+                <div class="my-col">
+                    <a href="Management.html" target="_blank" style="text-decoration: none; color: inherit;">
+                        <div class="my-card port-card">
+                            <div class="image">
+                                <img src="https://i.ibb.co/d0BY87Qk/Abstract-2.png" alt="Management Portfolio">
+                            </div>
+                            <h3 class="greet-heading blue-text">Management</h3>
+                        </div>
+                    </a>                    
+                </div>
+                <div class="my-col">
+                    <div class="my-card port-card">
+                        <div class="image">
+                            <img src="https://i.ibb.co/35qdmp0J/Screenshot-2024-10-30-165944.png" 
+                                 alt="Web Development Image">
+                        </div>
+                        <h3 class="greet-heading blue-text">
+                              DBMS
+                          </h3>
+                    </div>
+                </div>
+                <div class="my-col">
+                    <div class="my-card port-card">
+                        <div class="image">
+                            <img src="https://i.ibb.co/MxzjY5yN/Kafka.png" alt="SEO Image">
+                        </div>
+                        <h3 class="greet-heading blue-text">HTML & CSS</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="my-row">
+                <div class="my-col">
+                    <div class="my-card port-card">
+                        <div class="image">
+                            <img src="https://i.ibb.co/BVgY7RGy/Screenshot-2025-03-02-000916.png" 
+                                 alt="Content Writting Image">
+                        </div>
+                        <h3 class="greet-heading blue-text">
+                              Content Writing
+                          </h3>
+                    </div>
+                </div>
+                <div class="my-col">
+                    <div class="my-card port-card">
+                        <div class="image">
+                            <img src="https://i.ibb.co/CpPQ9BjY/Screenshot-2025-04-01-010201.png" 
+                                 alt="Wordpress Image">
+                        </div>
+                        <h3 class="greet-heading blue-text">
+                              Python
+                          </h3>
+                    </div>
+                </div>
+                <div class="my-col">
+                    <div class="my-card port-card">
+                        <div class="image">
+                            <img src="https://i.ibb.co/Y7RqpnTD/Screenshot-2025-04-01-004227.png" 
+                                 alt="Video Editing Image">
+                        </div>
+                        <h3 class="greet-heading blue-text">
+                              Intellectual Property
+                          </h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-text">
+            <h1 class="my-heading">About Me</h1>
+            <p class="lead-para">
+            Passionate Electronics enthusiast and wannabe an avid programmer with a knack for multitasking. As a six-time Nationals player in lawn tennis, I thrive in high-pressure situations and bring a competitive spirit to every endeavor. Committed to expanding my tech knowledge, I embrace challenges and constantly seek opportunities to contribute.
+            </p>
+            <p>
+                I'm an Engineering student and startup enthusiast, I founded Yellowside, a 3000-member community, fostering entrepreneurship in Ahmedabad and collaborated with organizations like eChai. Organized NIV-Hackathon, Scrutiny with SSIP and became a Licensee of TEDx event. Interned at i-Hub(IP) and SRISTI Foundation, gaining startup and innovation insights. My own startup attempt provided valuable experience.
+            </p>
+        </div>
+        <div class="about-image">
+            <img src="https://i.ibb.co/JjxLNTmN/Screenshot-2025-03-31-225112.png" alt="About Image">
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="services-heading">
+            <h1 class="my-heading text-center">Skills</h1>
+        </div>
+        <div class="services-content">
+            <div class="my-row">
+                <div class="my-col">
+                    <div class="my-card">
+                        <div class="icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3 class="greet-heading blue-text">Management</h3>
+                        <p class="small-para">
+                          I have strong management and leadership experience, having organized a TEDx event and chaired Impulse, my college’s inter-departmental sports fest. As the founder of YellowSide, a community of 3,000 young innovators, I connected students with industry experts to foster entrepreneurship.
+                        </p>
+                        <p class="small-para">
+Along with multiple management internships, these roles have honed my ability to plan, coordinate teams, and execute large-scale events effectively.
+                        </p>
+                    </div>
+                </div>
+                <div class="my-col">
+                    <div class="my-card">
+                        <div class="icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="greet-heading blue-text">
+                              Web development
+                          </h3>
+                        <p class="small-para">
+                            Web development refers to the creating, 
+                              building, and maintaining
+                            of websites. It includes aspects such as 
+                              web design, web publishing,
+                            web programming, and database management. 
+                              It is the creation of an
+                            application that works over the internet 
+                              i.e. websites.
+                        </p>
+                    </div>
+                </div>
+                <div class="my-col">
+                    <div class="my-card">
+                        <div class="icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="greet-heading blue-text">DBMS</h3>
+                        <p class="small-para">
+                           As an intermediate SQL and DBMS user, I am proficient in managing databases. I can efficiently write SQL queries for data retrieval, updates, and manipulation while ensuring data integrity and optimization. My skills also include normalizing databases, performing joins, and using indexing and other techniques to improve query performance.
+                        </p>
+                        <p class="small-para">
+                           I have hands-on experience with relational database management systems, making me capable of handling medium-complexity database tasks and contributing to database administration.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="my-row">
+                <div class="my-col">
+                    <div class="my-card">
+                        <div class="icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <h3 class="greet-heading blue-text">
+                              Content Writing
+                          </h3>
+                        <p class="small-para">
+                            As a content writer, I possess the ability to create engaging, clear, and informative written material tailored to various audiences. I am experienced in writing blogs, articles, and other forms of digital content, ensuring they are well-researched, SEO-friendly, and aligned with the intended messaging. My focus is on delivering high-quality, coherent content that captures readers’ attention while communicating the intended ideas effectively.
+                        </p>
+                    </div>
+                </div>
+                <div class="my-col">
+                    <div class="my-card">
+                        <div class="icon">
+                            <i class="fab fa-wordpress-simple"></i>
+                        </div>
+                        <h3 class="greet-heading blue-text">
+                              Wordpress Dev
+                          </h3>
+                        <p class="small-para">
+                            As a WordPress user, I am proficient in creating and managing websites, utilizing both the platform’s built-in tools and plugins to enhance functionality. I have experience customizing themes, optimizing site performance, and ensuring a seamless user experience. Whether it’s through content management, design adjustments, or integrating SEO practices, I can effectively use WordPress to build and maintain engaging, user-friendly websites.
+                      </p>
+                    </div>
+                </div>
+                <div class="my-col">
+                    <div class="my-card">
+                        <div class="icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3 class="greet-heading blue-text">
+                              Python
+                          </h3>
+                        <p class="small-para">
+                           As a Python user, I have experience in writing clean, efficient, and scalable code. I am comfortable with various Python libraries and frameworks, such as NumPy, Pandas, and Flask, and can utilize them for tasks like data manipulation, web development, and automation. My ability to solve problems using Python spans a variety of domains, and I focus on writing code that is both functional and easy to maintain.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+<section class="contact" id="contact">
+    <h1 class="my-heading text-center">Contact Me</h1>
+  
+    <div class="contact-content">
+      <div class="contact-form-container">
+        <form class="vertical-form" action="https://submit-form.com/H8sgov9yq" method="POST">
+          <label for="your-name">Your Name</label>
+          <input id="your-name" name="your-name" type="text" required>
+  
+          <label for="email">Email ID</label>
+          <input id="email" name="email" type="email" required>
+  
+          <label for="phone-number">Phone Number</label>
+          <input id="phone-number" name="phone-number" type="tel" pattern="[0-9]{10}" required>
+  
+          <label for="message">Message</label>
+          <textarea id="message" name="message" cols="30" rows="5" required></textarea>
+  
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+  
+      <div class="contact-details">
+        <h1 class="greet-heading">My Contact Details</h1>
+        <div class="details">
+          <h5 class="contact-heading">EMAIL</h5>
+          <p class="contact-text">antarikshdave@gmail.com</p>
+        </div>
+        <div class="details">
+          <h5 class="contact-heading">PHONE</h5>
+          <p class="contact-text">+91 9106674180</p>
+        </div>
+        <div class="details">
+          <h5 class="contact-heading">ADDRESS</h5>
+          <p class="contact-text">Ahmedabad, Gujarat</p>
+          <p>EC Department</p>
+          <p>LDCE, Navrangpura</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+    <!-- Footer section -->
+<footer class="footer">
+    <div class="footer-content text-center">
+        <h4>
+            This portfolio website template is created 
+            by Antariksh Dave.
+        </h4>
+        <div class="social-links">
+            <div class="footer-menu">
+                <ul class="footer-menu-list">
+                    <li class="footer-list-items">
+                        <a class="footer-links" href="https://www.facebook.com/profile.php?id=100093631670973" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </li>
+                    <li class="footer-list-items">
+                        <a class="footer-links" href="https://twitter.com/AntarikshD45665" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </li>
+                    <li class="footer-list-items">
+                        <a class="footer-links" href="https://instagram.com/antariksh_dave" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </li>
+                    <li class="footer-list-items">
+                        <a class="footer-links" href="https://linkedin.com/in/antariksh-dave-943382264" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div> 
+</footer> 
